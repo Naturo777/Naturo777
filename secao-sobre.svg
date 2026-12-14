@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="O caminho até aqui...">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="286" x2="550" y1="0" y2="0"><stop offset="0" stop-color="#b69cff"/><stop offset="1" stop-color="#22d38e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="150" rx="18" fill="#13101d"/>
+  <text x="40" y="52" font-family="'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="2" fill="#22d38e">SOBRE</text>
+  <text x="40" y="112" font-family="'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="-0.8" fill="#ece9f5">O caminho <tspan fill="url(#g)">até aqui...</tspan></text>
+</svg>
