@@ -51,7 +51,18 @@ Cada projeto parte de dados oficiais, passa por um pipeline em Python e termina 
       <code>Python</code> <code>pandas</code> <code>Limpeza de dados</code> <code>Chart.js</code><br><br>
       <a href="https://naturo777.github.io/dashboard-desastres-clima/"><b>Abrir dashboard</b></a> · <a href="https://github.com/Naturo777/dashboard-desastres-clima">Ver código</a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Naturo777/dashboards-power-bi"><img src="https://raw.githubusercontent.com/Naturo777/dashboards-power-bi/main/imagens/nexo-vendas.webp" alt="Relatório de vendas da Nexo no Power BI"></a>
+      <samp>Power BI e SQL · 6 relatórios e 11 consultas</samp>
+      <h3>Os mesmos dados no Power BI e em SQL</h3>
+      Fins de semana somam <b>21,4 mortes por dia</b> nas rodovias federais, contra 18,3 em feriadões e 13,1 em dias úteis.
+      <ul>
+        <li>Seis relatórios .pbip com modelo em estrela, medidas DAX e Power Query, versionados no Git.</li>
+        <li>Consultas em SQLite com CTEs, funções de janela e agregação condicional: curva ABC, turnover, absenteísmo e resultado mensal.</li>
+      </ul>
+      <code>Power BI</code> <code>DAX</code> <code>SQL</code> <code>SQLite</code><br><br>
+      <a href="https://github.com/Naturo777/dashboards-power-bi"><b>Ver relatórios</b></a> · <a href="https://github.com/Naturo777/analises-sql">Ver consultas SQL</a>
+    </td>
   </tr>
 </table>
 
